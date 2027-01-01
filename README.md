@@ -37,7 +37,7 @@ eas build --platform android --profile preview
 
 ## Individual project
 
-Student: M. ABDUL REHMAN GUL. This is an individual project with no group members. The code and report draft were prepared with AI assistance at the student's request; review and understand the code before the class demo.
+Student: M. ABDUL REHMAN GUL. This is an individual project with no group members.
 
 ## Learning reference
 
